@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#140021">
+  <title>VPLUS Free Spin Promotion</title>
+  <style>
+    :root {
+      --bg: #140021;
+      --panel: rgba(58, 18, 91, .92);
+      --gold: #ffd54a;
+      --gold-2: #d9aa2b;
+      --text: #fff;
+      --muted: #e4d9ee;
+      --line: rgba(255,255,255,.15);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at top, rgba(104, 36, 145, .48), transparent 48%),
+        var(--bg);
+      line-height: 1.55;
+    }
+    .banner {
+      width: 100%;
+      padding: 0;
+      min-height: 0;
+      display: block;
+      border-bottom: 3px solid var(--gold-2);
+      line-height: 0;
+    }
+    .banner img { display: block; width: 100%; height: auto; }
+
+    /* Main content spans almost the full page width */
+    .container {
+      width: 100%;
+      max-width: none;
+      margin: 0 auto;
+      padding: 28px 34px 10px;
+    }
+    .intro {
+      text-align: center;
+      color: var(--muted);
+      margin: 0 auto 24px;
+      max-width: 780px;
+    }
+    .intro strong { color: var(--gold); }
+    .section-title {
+      text-align: center;
+      color: var(--gold);
+      font-size: clamp(24px, 4vw, 32px);
+      margin: 34px 0 18px;
+    }
+
+    /* The campaign detail card is one full-width row */
+    .cards {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
+      width: 100%;
+    }
+    .card {
+      display: block;
+      width: 100%;
+      max-width: none;
+      background: var(--panel);
+      border: 1.5px solid var(--gold-2);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.16);
+    }
+    .card h2 {
+      color: var(--gold);
+      font-size: 20px;
+      margin-bottom: 14px;
+    }
+
+    /* Each detail label sits above its text, aligned to the left */
+    .detail-row {
+      display: block;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .detail-row:last-child { border-bottom: 0; }
+    .detail-row .label {
+      display: block;
+      color: #e9d9f5;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .detail-row .value {
+      display: block;
+      text-align: left;
+      color: #fff;
+    }
+    .highlight { color: var(--gold); font-weight: 800; }
+
+    .games {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .game {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      background: rgba(255,255,255,.055);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 13px;
+    }
+    .game img {
+      width: 64px;
+      height: 64px;
+      object-fit: cover;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+    .game-info { min-width: 0; }
+    .game-id {
+      display: inline-block;
+      margin-bottom: 6px;
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      background: rgba(255,213,74,.1);
+      border: 1px solid rgba(255,213,74,.25);
+      border-radius: 7px;
+      padding: 3px 8px;
+      text-align: center;
+    }
+    .game-name { font-weight: 700; font-size: 14px; overflow-wrap: anywhere; }
+    .terms { padding-left: 22px; }
+    .terms li { padding: 0 0 12px 4px; color: #f5eefb; }
+    .terms li::marker { color: var(--gold); font-weight: 800; }
+    .notice {
+      margin-top: 20px;
+      border-left: 4px solid var(--gold);
+      padding: 14px 16px;
+      background: rgba(255,213,74,.08);
+      border-radius: 0 10px 10px 0;
+      color: #fff4c8;
+    }
+    .bottom {
+      text-align: center;
+      color: var(--gold);
+      font-size: 19px;
+      font-weight: 800;
+      padding: 30px 10px 38px;
+    }
+    .footer {
+      text-align: center;
+      color: #bba9ca;
+      font-size: 12px;
+      padding: 0 15px 24px;
+    }
+    @media (max-width: 700px) {
+      .container { padding: 22px 16px 10px; }
+      .games { grid-template-columns: 1fr; }
+      .game { gap: 8px; padding: 10px; }
+      .game img { width: 52px; height: 52px; }
+      .game-id { font-size: 11px; }
+      .card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="banner">
+    <img src="background.png" alt="VPLUS Free Spin Bonus Banner">
+  </header>
+
+  <main class="container">
+    <p class="intro">
+      Accumulate <strong>PHP 100 in daily valid turnover</strong> on eligible games
+      to claim <strong>10 Free Spins</strong>.
+    </p>
+
+    <section class="cards" aria-label="Promotion details">
+      <article class="card">
+        <h2>🎁 Campaign Details</h2>
+        <div class="detail-row">
+          <div class="label">How to Participate</div>
+          <div class="value">Accumulate a total valid turnover of PHP 100 across the eligible games within one day to claim 10 Free Spins.</div>
+        </div>
+        <div class="detail-row">
+          <div class="label">Campaign Period</div>
+          <div class="value">XX JAN 2027 12:00 PM - XX JAN 2027 12:00 PM (GMT+8)</div>
+        </div>
+        <div class="detail-row">
+          <div class="label">Claim Limit</div>
+          <div class="value">1 claim per player per day</div>
+        </div>
+        <div class="detail-row">
+          <div class="label">Withdrawal Limit</div>
+          <div class="value">No withdrawal limit</div>
+        </div>
+      </article>
+    </section>
+
+    <section aria-label="Eligible games">
+      <h2 class="section-title">Eligible Games</h2>
+      <div class="games">
+        <div class="game">
+          <img src="330000027.jpeg" alt="Pompeii's Blaze">
+          <div class="game-info">
+            <div class="game-id">330000027</div>
+            <div class="game-name">Pompeii's Blaze</div>
+          </div>
+        </div>
+        <div class="game">
+          <img src="330000915.jpeg" alt="Devil's Frenzy">
+          <div class="game-info">
+            <div class="game-id">330000915</div>
+            <div class="game-name">Devil's Frenzy</div>
+          </div>
+        </div>
+        <div class="game">
+          <img src="330000025.jpeg" alt="Five Blessings Arrive">
+          <div class="game-info">
+            <div class="game-id">330000025</div>
+            <div class="game-name">Five Blessings Arrive</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:22px">
+      <h2>📜 Terms &amp; Conditions</h2>
+      <ol class="terms">
+        <li>Players who accumulate a total valid turnover of PHP 100 across the three eligible games are entitled to claim 10 Free Spins.</li>
+        <li>Each Free Spin has a fixed bet value of PHP 1.</li>
+        <li>Each player may qualify for and claim 10 Free Spins once per day.</li>
+        <li>All claimed Free Spins must be completed within 12 hours of claiming. Any unused Free Spins will automatically expire and be cancelled by the system.</li>
+        <li>Players must return to the original game in which the Free Spins were triggered to complete any remaining Free Spins.</li>
+        <li>Turnover accumulation resets daily at 00:00 (GMT+8). Players must accumulate the required turnover again to qualify for the next day's reward.</li>
+        <li>Players with unused Free Spins from the previous day may still qualify for and claim the next day's reward. The remaining Free Spins will remain valid within their original 12-hour validity period.</li>
+        <li>Winnings generated from Free Spins can be withdrawn directly without any additional wagering requirements.</li>
+        <li>VPLUS reserves the final right of interpretation of this promotion.</li>
+      </ol>
+    </section>
+
+    <div class="bottom">
+      Accumulate Your Turnover and Claim Your Free Spins!
+    </div>
+
+    <div class="footer">
+      VPLUS reserves the right to modify or terminate this promotion in accordance with the applicable terms.
+    </div>
+  </main>
+</body>
+</html>
